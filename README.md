@@ -230,7 +230,7 @@ See `plan.md` for the full 3-phase plan and excluded patches table.
 
 ## License
 
-MIT — all WarpMC patches are MIT unless noted in patch headers. See `LICENSE`. Paper/Paperweight material retains its original license (`PaperMC/Paper`, `PaperMC/paperweight`).
+MIT — all WarpMC patches are MIT unless noted in patch headers. See `LICENSE`. Paper/Paperweight and other upstream material retain their original licenses; see [THIRD_PARTY.md](THIRD_PARTY.md) for details.
 
 ---
 
