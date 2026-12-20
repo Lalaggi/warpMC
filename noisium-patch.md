@@ -1,6 +1,6 @@
 # Noisium Port to Purpur
 
-Porting [noisium-forked](InspirationForPerformancePatches/noisium-forked/) world generation optimizations as Purpur source patches.
+Porting world generation optimizations from `noisium-forked` (a local research clone, not vendored in this repo) as Purpur source patches.
 
 ## Overview
 
